@@ -1,2 +1,21 @@
-Site,Col_Company,Col_Recruit,Col_detail,Col_url 
-Job_Korea,테스트회사,데이터분석가,서울,www.jobkorea.co.kr 
+Site,Col_Company,Col_Recruit,Col_url
+Job_Korea,보넘테크㈜,증권회사 ETF LP시스템 운영 파견 직원 채용,https://www.jobkorea.co.kr/Recruit/GI_Read/49096839?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=1&sc=552
+Job_Korea,메디펀,MTT 기반 차세대 앱 서비스 개발자 채용,https://www.jobkorea.co.kr/Recruit/GI_Read/49094363?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=2&sc=552
+Job_Korea,브이엔티지,플랫폼 엔지니어,https://www.jobkorea.co.kr/Recruit/GI_Read/49080626?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=3&sc=552
+Job_Korea,디자인캠프이엠,기업부설연구소 H/W 회로개발 신입/경력 채용,https://www.jobkorea.co.kr/Recruit/GI_Read/49081429?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=4&sc=552
+Job_Korea,오토프로메이커,"소셜 네트워킹 기반의 신규 크로스 플랫폼 SNS 서비스(AOS, iOS) 앱 개발",https://www.jobkorea.co.kr/Recruit/GI_Read/48819450?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=5&sc=552
+Job_Korea,보람상조개발㈜,[보람그룹] CRM 데이터분석(DA) 채용,https://www.jobkorea.co.kr/Recruit/GI_Read/48956008?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=1&sc=630
+Job_Korea,콘센트릭스서비스코리아,데이터분석태깅/기획,https://www.jobkorea.co.kr/Recruit/GI_Read/48877378?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=2&sc=630
+Job_Korea,넛지헬스케어㈜,[캐시워크-병역특례] 데이터분석 병역특례 대상자 모집,https://www.jobkorea.co.kr/Recruit/GI_Read/48921518?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=3&sc=630
+Job_Korea,넛지헬스케어㈜,[캐시워크] 데이터분석 담당 채용전환형 인턴,https://www.jobkorea.co.kr/Recruit/GI_Read/48921525?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=4&sc=630
+Job_Korea,㈜메인라인,"데이터 사이언티스트 채용(데이터분석, LLM구축 등)",https://www.jobkorea.co.kr/Recruit/GI_Read/49087863?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=5&sc=630
+Job_Korea,에듀캔버스,데이터분석 및 웹기획 담당자 채용,https://www.jobkorea.co.kr/Recruit/GI_Read/48981952?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=6&sc=630
+Job_Korea,㈜인터엑스,[강남오피스]CAD데이터분석및자동화엔지니어,https://www.jobkorea.co.kr/Recruit/GI_Read/48919612?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=7&sc=630
+Job_Korea,㈜다이트랩,"[다이트랩] SQL, Python 활용 데이터분석 경력직 채용(3년이상)",https://www.jobkorea.co.kr/Recruit/GI_Read/49020905?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=8&sc=630
+Job_Korea,㈜네피리티,[(주)네피리티/제주] 데이터분석 및 AI모델 개발 모집,https://www.jobkorea.co.kr/Recruit/GI_Read/49051862?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=9&sc=630
+Job_Korea,㈜스윗스위치,온라인 커머스 MD 채용 (스마트스토어/자사몰 운영·매출관리·데이터분석),https://www.jobkorea.co.kr/Recruit/GI_Read/48887976?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=11&sc=630
+Job_Korea,㈜네피리티,[(주)네피리티/서울] 데이터분석 및 AI모델 개발 모집,https://www.jobkorea.co.kr/Recruit/GI_Read/49036812?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=12&sc=630
+Job_Korea,글로빛㈜,"[글로빛] 빅데이터분석,AI(머신러닝,딥러닝) 가능한 박사님 모십니다",https://www.jobkorea.co.kr/Recruit/GI_Read/48879803?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=13&sc=630
+Job_Korea,㈜제이앤비컨설팅,(여의도/연3468) 현대카드 PLCC오토2팀 DATA분석 채용,https://www.jobkorea.co.kr/Recruit/GI_Read/49086236?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=14&sc=630
+Job_Korea,㈜스마트카라,"(주)스마트카라 CS팀(운영관리,AS데이터분석) 부문 채용",https://www.jobkorea.co.kr/Recruit/GI_Read/48985676?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=15&sc=630
+Job_Korea,㈜넥슨네트웍스,[넥슨네트웍스] 게임서비스/게임QA 채용연계형 인턴 모집 (판교센터),https://www.jobkorea.co.kr/Recruit/GI_Read/49065821?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D&listno=16&sc=630
